@@ -11,7 +11,7 @@ export const SLIDES = [
 export const FLEET_SPECS = ['[INSERT_SPEC_1]','[INSERT_SPEC_2]'];
 export const SAMVITYA_ENDORSEMENTS = [
   { name:'Brig. Sushil Bhasin and Dr. P.K Jha with Captain Manas', title:'[INSERT_DESIGNATION]', quote:'[INSERT_VERIFIED_QUOTE]' },
-  { name:'Enter name', title:'[INSERT_DESIGNATION]', quote:'[INSERT_VERIFIED_QUOTE]' },
+  { name:'Brig. Sushil Bhasin and Dr. P.K Jha with The team', title:'[INSERT_DESIGNATION]', quote:'[INSERT_VERIFIED_QUOTE]' },
 ];
 export const FILTERS = ['All Highlights','VIP Recognitions'];
 export const ACHIEVEMENTS = [
@@ -31,8 +31,8 @@ export const CONTACT_INFO = {
   email: CONTACT_EMAIL,
   affiliation: 'VIT Bhopal University',
   phones: [
-    { label: 'Team Captain', name: 'Manas Sahu', phone: '[INSERT_PHONE_NUMBER]' },
-    { label: 'Team Manager', name: 'Anoushka Bakshi', phone: '[INSERT_PHONE_NUMBER]' },
+    { label: 'Team Captain', name: 'Manas Sahu', phone: '+91-7208496544' },
+    { label: 'Team Manager', name: 'Anoushka Bakshi', phone: '+91-9818118841' },
   ],
   socials: { LinkedIn: 'https://www.linkedin.com/company/vidrut-dronesofficial/', Instagram: 'https://www.instagram.com/vidrutdrones?knvt=cnlueHk0eWw4M2xh', GitHub: '[INSERT_GITHUB_URL]' },
 };
