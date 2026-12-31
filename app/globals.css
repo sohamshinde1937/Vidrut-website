@@ -1,0 +1,36 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+:root{--bg:#050A14;--card:#0B1426;--line:rgba(30,107,255,.25);--blue:#1E6BFF;--sky:#4DA3FF;--text:#F5F8FF;--muted:#9FB0CC;--glow:0 0 30px rgba(30,107,255,.35);color-scheme:dark}
+[data-theme="sky"]{--bg:#0A1B3D;--card:#10285A;--line:rgba(77,163,255,.35);--muted:#B8C8E6}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--font-inter),sans-serif;overflow-x:hidden}
+body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:0;background-image:linear-gradient(rgba(30,107,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(30,107,255,.07) 1px,transparent 1px);background-size:60px 60px}
+main,footer{position:relative;z-index:1}
+section{max-width:72rem;margin:0 auto;padding:4rem 1rem;scroll-margin-top:6rem}
+h1,h2,h3,.orb,.font-head{font-family:var(--font-orbitron),sans-serif}
+h2,.sec-title{font-size:clamp(1.6rem,4vw,2.4rem);font-weight:900;text-transform:uppercase;margin-bottom:2rem}
+.sec-title span{color:var(--blue)}
+.tag,#wall h2::before{font-family:var(--font-orbitron);font-size:.7rem;font-weight:500;letter-spacing:.3em;color:var(--sky);text-transform:uppercase}
+#wall h2::before{content:'// Visitor wall';display:block}
+.font-mono{font-family:var(--font-inter),sans-serif}
+.card{background:linear-gradient(160deg,rgba(15,30,60,.85),rgba(8,16,32,.9));border:1px solid var(--line);border-radius:12px;transition:transform .3s,box-shadow .3s,border-color .3s}
+[data-theme="sky"] .card{background:var(--card)}
+@media (hover:hover){.card:not(form):hover{transform:perspective(900px) rotateX(1.5deg) rotateY(-1.5deg);border-color:var(--sky);box-shadow:var(--glow)}}
+#video .card:hover,#model .card:hover{transform:none}
+.btn{display:inline-block;font-family:var(--font-orbitron);font-size:.75rem;font-weight:700;text-transform:uppercase;padding:.85rem 1.6rem;background:var(--blue);color:#fff;clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%);transition:.2s}
+.btn:hover{transform:translateY(-2px);filter:drop-shadow(0 0 10px var(--blue))}
+.btn:disabled{opacity:.4}
+.btn-out{background:rgba(30,107,255,.14);box-shadow:inset 0 0 0 1px var(--sky);color:var(--sky)}
+.field{width:100%;border-radius:8px;background:var(--bg);border:1px solid var(--line);color:var(--text);padding:.75rem}
+:focus-visible{outline:2px solid var(--sky);outline-offset:-3px}
+/* theme the older utility colours used by Wall, Img, Footer */
+.text-slate-600,.text-slate-700{color:var(--muted)}.text-cyan,.text-safety{color:var(--sky)}.text-blue-950{color:var(--text)}.bg-ink{background-color:var(--bg)}
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--blue),var(--sky));z-index:60}
+#glow{position:fixed;width:360px;height:360px;margin:-180px;left:var(--mx,-999px);top:var(--my,-999px);border-radius:50%;background:radial-gradient(circle,rgba(30,107,255,.18),transparent 70%);pointer-events:none;z-index:2}
+.splash{position:fixed;inset:0;z-index:100;background:#050A14;display:grid;place-content:center;justify-items:center;gap:1rem;animation:out .4s 1.4s forwards}
+.splash i{display:block;width:180px;height:2px;background:var(--blue);transform-origin:left;animation:load 1.4s linear}
+@keyframes load{from{transform:scaleX(0)}}@keyframes out{to{opacity:0;visibility:hidden}}
+.float{animation:float 5s ease-in-out infinite}@keyframes float{50%{transform:translateY(-18px)}}
+.parallax{transform:translate(calc(var(--px,0)*14px),calc(var(--py,0)*14px))}
+.hud{position:absolute;width:28px;height:28px;border-style:solid;border-color:var(--sky);pointer-events:none}
+html[data-kiosk] form,html[data-kiosk] .nav-links,html[data-kiosk] #wall .btn{display:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.float,.parallax{animation:none;transform:none}}
